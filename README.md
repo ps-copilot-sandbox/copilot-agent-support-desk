@@ -32,10 +32,10 @@ These checks show what you did in the workshop. They do not measure productivity
 
 - Obtain Copilot access and verify cloud agent, MCP and plugin policies with your facilitator. Use an approved training account and repository.
 - Install Git, Node.js v20+ with its built-in test runner, Python 3 (or another local HTTP server), GitHub CLI, Copilot CLI, an IDE with Copilot Chat, and the Copilot app if available. Authenticate the clients and GitHub CLI (`gh auth login`).
-- [Fork the repository](https://github.com/ps-copilot-sandbox/agents-workshop/fork), enable Issues in your fork if necessary, and replace USERNAME below.
+- [Fork the repository](https://github.com/ps-copilot-sandbox/copilot-agent-support-desk/fork), enable Issues in your fork if necessary, and replace USERNAME below.
 
 ```bash
-git clone https://github.com/USERNAME/agents-workshop.git support-desk
+git clone https://github.com/USERNAME/copilot-agent-support-desk.git support-desk
 cd support-desk
 node --test
 python3 -m http.server 8000

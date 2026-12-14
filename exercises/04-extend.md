@@ -19,7 +19,7 @@ Connect Copilot to tools outside the editor: the GitHub MCP server to read a fea
 
 MCP, the Model Context Protocol, extents what an agent can do with extra context and tools. Copilot CLI ships with the GitHub MCP server, read-only by default, so there is nothing to install.
 
-1. On GitHub.com, create this issue in your `agents-workshop` fork. Do not assign it.
+1. On GitHub.com, create this issue in your `copilot-agent-support-desk` fork. Do not assign it.
 
    ```text
    Title: Flag overdue tickets
@@ -32,7 +32,7 @@ MCP, the Model Context Protocol, extents what an agent can do with extra context
 **💬 Copy-ready Copilot prompt**
 
 ```text
-Use the GitHub MCP server to read the open issue "Flag overdue tickets" in my agents-workshop fork. List its acceptance criteria and propose node:test cases for each, including the exact boundary at each target. Do not change any files.
+Use the GitHub MCP server to read the open issue "Flag overdue tickets" in my copilot-agent-support-desk fork. List its acceptance criteria and propose node:test cases for each, including the exact boundary at each target. Do not change any files.
 ```
 
 **✅ Check:** The answer shows a GitHub MCP tool call and test cases such as "urgent at 59 minutes is not overdue".
