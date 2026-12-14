@@ -1,0 +1,10 @@
+{
+  "name": "support-desk",
+  "version": "0.3.0",
+  "private": true,
+  "description": "A small support-ticket tracker for practicing GitHub Copilot agent workflows. No dependencies and no install step.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

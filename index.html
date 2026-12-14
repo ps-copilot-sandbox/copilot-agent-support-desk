@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Support Desk</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <h1>Support Desk</h1>
+        <p class="tagline">Training app with synthetic tickets. Changes are saved in this browser only.</p>
+      </div>
+      <ul class="summary" id="summary" aria-label="Tickets by status"></ul>
+      <button type="button" class="button-secondary" id="reset">Reset demo data</button>
+    </header>
+
+    <main class="layout">
+      <section class="queue" aria-labelledby="queue-heading">
+        <h2 id="queue-heading" class="visually-hidden">Ticket queue</h2>
+        <form class="filters" id="filters" role="search">
+          <label class="field field-search">
+            <span>Search</span>
+            <input type="search" id="search" name="search" placeholder="ID, title, or customer" autocomplete="off" />
+          </label>
+          <label class="field">
+            <span>Status</span>
+            <select id="status-filter" name="status"></select>
+          </label>
+          <label class="field">
+            <span>Priority</span>
+            <select id="priority-filter" name="priority"></select>
+          </label>
+        </form>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <ul class="ticket-list" id="ticket-list"></ul>
+      </section>
+
+      <section class="detail" id="detail" aria-labelledby="detail-heading" tabindex="-1">
+        <h2 id="detail-heading">Select a ticket</h2>
+      </section>
+    </main>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
